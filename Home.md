@@ -1,6 +1,6 @@
 # Suomi.fi-käyttöönotto
 
-1. Ilmoita, että haluatte aloittaa viestien lähetys REST-rajapinnan kautta: viestit-kayttoonotot@dvv.fi
+1. Ilmoittakaa, että haluatte aloittaa viestien lähetys REST-rajapinnan kautta: viestit-kayttoonotot@dvv.fi
    *  Ohjeita: https://kehittajille.suomi.fi/palvelut/viestit/kayttoonotto
 2. Varmistakaa, että teillä on paperipostisopimus Postin kanssa, se tarvitaan mahdollisten kirjeiden lähetykseen suomi.fi:n kautta.
    * https://kehittajille.suomi.fi/palvelut/viestit/kayttoonotto/tulostus-kuoritus-ja-jakelupalvelun-kayttoonotto
