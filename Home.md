@@ -1,4 +1,4 @@
-# Käyttöönotto
+# Suomi.fi-käyttöönotto
 
 1. Ilmoita, että haluatte aloittaa viestien lähetys REST-rajapinnan kautta: viestit-kayttoonotot@dvv.fi
 *  Ohjeita: https://kehittajille.suomi.fi/palvelut/viestit/kayttoonotto
