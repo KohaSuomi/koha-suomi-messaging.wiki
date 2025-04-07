@@ -38,8 +38,9 @@
 ``` 
 5. Koha tarvitsee uuden suomifi-viestiasetuksen.
 * Kehittäjä ajaa skriptin, https://github.com/KohaSuomi/koha-suomi-messaging/blob/master/Pate/misc/set_suomifi_messaging.pl
-6. Viestiasetuksiin ilmestyy uusi valinta, suomifi
+6. Määrittele viestipohjiin suomifi-viesteille pohjat.
+7. Viestiasetuksiin ilmestyy uusi valinta, suomifi
 
 ![Screenshot 2025-04-07 at 08-51-27 Patron details for Paul Atreides (123456789) › Patrons › Koha](https://github.com/user-attachments/assets/082473e1-e25c-48d0-a168-004c7dbde844)
 
-7. Palautuskehotuksiin suomifi-vaihtoehtoa ei tarvitse valita, tulosteet saadaan lähtemään automaattisesti Suomi.fi-palveluun. Näin tapahtuu myös noutoilmoituksille joista muodostuu tuloste, jos muuta tapaa ei ole.
+8. Palautuskehotuksiin suomifi-vaihtoehtoa ei tarvitse valita, tulosteet saadaan lähtemään automaattisesti Suomi.fi-palveluun. Näin tapahtuu myös noutoilmoituksille joista muodostuu tuloste, jos muuta tapaa ei ole.
