@@ -1,12 +1,12 @@
 # Suomi.fi-käyttöönotto
 
 1. Ilmoita, että haluatte aloittaa viestien lähetys REST-rajapinnan kautta: viestit-kayttoonotot@dvv.fi
-*  Ohjeita: https://kehittajille.suomi.fi/palvelut/viestit/kayttoonotto
+   *  Ohjeita: https://kehittajille.suomi.fi/palvelut/viestit/kayttoonotto
 2. Varmistakaa, että teillä on paperipostisopimus Postin kanssa, se tarvitaan mahdollisten kirjeiden lähetykseen suomi.fi:n kautta.
-* https://kehittajille.suomi.fi/palvelut/viestit/kayttoonotto/tulostus-kuoritus-ja-jakelupalvelun-kayttoonotto
+   * https://kehittajille.suomi.fi/palvelut/viestit/kayttoonotto/tulostus-kuoritus-ja-jakelupalvelun-kayttoonotto
 3. Tunnukset palvelimelle
-* REST-rajapintaa varten tunnus ja salasana, saadaan DVV:ltä
-* Paperipostia varten tunnus ja salasana, saadaan Postilta.
+   * REST-rajapintaa varten tunnus ja salasana, saadaan DVV:ltä
+   * Paperipostia varten tunnus ja salasana, saadaan Postilta.
 4. Asetukset REST-lähetykseen
 
 ```xml
@@ -37,7 +37,7 @@
 </ksmessaging>
 ``` 
 5. Koha tarvitsee uuden suomifi-viestiasetuksen.
-* Kehittäjä ajaa skriptin, https://github.com/KohaSuomi/koha-suomi-messaging/blob/master/Pate/misc/set_suomifi_messaging.pl
+   * Kehittäjä ajaa skriptin, https://github.com/KohaSuomi/koha-suomi-messaging/blob/master/Pate/misc/set_suomifi_messaging.pl
 6. Määrittele viestipohjiin suomifi-viesteille pohjat.
 7. Viestiasetuksiin ilmestyy uusi valinta, suomifi
 
