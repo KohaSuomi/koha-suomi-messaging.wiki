@@ -44,3 +44,11 @@
 ![Screenshot 2025-04-07 at 08-51-27 Patron details for Paul Atreides (123456789) › Patrons › Koha](https://github.com/user-attachments/assets/082473e1-e25c-48d0-a168-004c7dbde844)
 
 8. Palautuskehotuksiin suomifi-vaihtoehtoa ei tarvitse valita, tulosteet saadaan lähtemään automaattisesti Suomi.fi-palveluun. Näin tapahtuu myös noutoilmoituksille joista muodostuu tuloste, jos muuta tapaa ei ole.
+9. Kehittäjä ajastaa cronit:
+```
+  30 09 * * *        $TRIGGER cronjobs/pate.pl --suomifi
+  45 09 * * *        $TRIGGER cronjobs/pate.pl --suomifi
+  */15 10-19 * * *   $TRIGGER cronjobs/pate.pl --suomifi
+  00 20 * * *        $TRIGGER cronjobs/pate.pl --suomifi
+  52 20 * * *        $TRIGGER cronjobs/pate.pl --letters-as-suomifi-rest
+```
