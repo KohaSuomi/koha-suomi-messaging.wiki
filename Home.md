@@ -5,7 +5,7 @@
 2. Varmistakaa, että teillä on paperipostisopimus Postin kanssa, se tarvitaan mahdollisten kirjeiden lähetykseen suomi.fi:n kautta.
    * https://kehittajille.suomi.fi/palvelut/viestit/kayttoonotto/tulostus-kuoritus-ja-jakelupalvelun-kayttoonotto
 3. Tunnukset palvelimelle
-   * REST-rajapintaa varten tunnus ja salasana, saadaan DVV:ltä
+   * REST-rajapintaa varten käyttäjätunnus, salasana ja palvelutunnus (serviceid), saadaan DVV:ltä
    * Paperipostia varten tunnus ja salasana, saadaan Postilta.
 4. Asetukset REST-lähetykseen
 
@@ -27,9 +27,9 @@
          <cachekey>token-name</cachekey>
          <rest>
           <baseUrl>https://api.messages.suomi.fi</baseUrl>
-          <serviceid>foo_baa</serviceid>
-          <username>koha_foo</username>
-          <password>pass</password>
+          <serviceid>foo_baa</serviceid> <!-- palvelutunnus -->
+          <username>koha_foo</username> <!-- käyttäjätunnus -->
+          <password>pass</password> <!-- salasana -->
          </rest>
        </default>
     </branches>
