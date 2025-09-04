@@ -8,7 +8,7 @@
 
 ## Kehittäjät
 
-1. Lisää suomifi-asetukset koha-conf.xml tiedostoon ja muuta tunnukset, contact ja cache-key oikeiksi.
+1. Lisää suomifi-asetukset koha-conf.xml tiedostoon ja muuta tunnukset, contact ja cachekey oikeiksi.
 
 ```xml
 <ksmessaging>
