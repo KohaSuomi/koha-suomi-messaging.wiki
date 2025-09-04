@@ -3,7 +3,7 @@
 1. Toimita Suomi.fi:n REST-tunnukset ja PostiMessaging tunnukset kehittäjälle.
 2. DVV antaa pari testihetua testausta varten. Käy lisäämässä oma sähköposti hetuille ja muuta ilmoituksen kieli sille kielelle mitä halutaan testata. Hetuja saattaa käyttää joku muukin, DVV:llä ei ole uniikkeja hetuja kaikille.
 3. Tee testiaineistot halutuilla kielillä.
-4. Toimita tieto viestist, hetusta ja kielestä kehittäjälle.
+4. Toimita tieto viestistä, hetusta ja kielestä kehittäjälle.
 5. Sovi kehittäjän kanssa testauksesta.
 
 ## Kehittäjät
