@@ -46,7 +46,7 @@ perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/mis
 ``` 
 Viestitäppien näkyvyyttä voi säätää paikallisella SuomiFiMessaging-järjestelmäasetuksella
 
-3. Vaihda väliaikainen salasana (tehtävä myös tuotantokäyttöönotossa)
+3. Vaihda väliaikainen salasana (tehtävä myös tuotantokäyttöönotossa). Lisää uusi luotu salasana asetukseen.
 ```
 perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/cronjobs/change-suomifi-password.pl --old_password='<salasana>'
 ```
