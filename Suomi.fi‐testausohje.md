@@ -54,10 +54,10 @@ perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/cro
 5. Aja lähetysskripti halutuilla parametreillä.
    * Suomifi-tyyppisten viestien lähetys
    ```
-   perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/cronjobs/pate.pl --suomifi <testihetu>
+   perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/cronjobs/pate.pl --suomifi --test-id=<testihetu> --messages=<number>
    ``` 
    * Print-tyyppisten lähetys Suomi.fi:n kautta
    ```
-   perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/cronjobs/pate.pl --letters-as-suomifi-rest <testihetu>
+   perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/cronjobs/pate.pl --letters-as-suomifi-rest --test-id=<testihetu> --messages=<number>
    ``` 
 6. Jos halutaan testata hetuttoman asiakkaan lähetystä, jätetään testihetu asettamatta. Tässä tapauksessa pitää sopia Postin kanssa, että he lähettävät sähköpostiin testitulosteen tarkistettavaksi.
