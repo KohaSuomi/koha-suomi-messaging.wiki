@@ -61,3 +61,12 @@ perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/cro
    perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/cronjobs/pate.pl --letters-as-suomifi-rest --test-id=<testihetu> --messages=<number>
    ``` 
 6. Jos halutaan testata hetuttoman asiakkaan lähetystä, jätetään testihetu asettamatta. Tässä tapauksessa pitää sopia Postin kanssa, että he lähettävät sähköpostiin testitulosteen tarkistettavaksi.
+
+Kirjeen testaukseen Postin kanssa sinne pitää lähettää seuraavat tiedot.
+
+```
+Ympäristö: <kimppa>-test.koha-suomi.fi
+Aineiston nimi: <tiedostonnimi>.pdf
+Lähetysaika: <lähetysaika>
+SendLetterid: <message_id>
+```
