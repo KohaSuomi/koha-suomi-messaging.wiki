@@ -62,11 +62,11 @@ perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/cro
    ``` 
 6. Jos halutaan testata hetuttoman asiakkaan lähetystä, jätetään testihetu asettamatta. Tässä tapauksessa pitää sopia Postin kanssa, että he lähettävät sähköpostiin testitulosteen tarkistettavaksi.
 
-Kirjeen testaukseen Postin kanssa sinne pitää lähettää seuraavat tiedot.
+Kirjeen testaukseen Postin kanssa sinne pitää lähettää seuraavat tiedot. Suomi.fi:n messageId-arvoa varten täytyy aktivoida DEBUG-tulostus sessiolle `export DEBUG=1`
 
 ```
 Ympäristö: <kimppa>-test.koha-suomi.fi
 Aineiston nimi: <tiedostonnimi>.pdf
 Lähetysaika: <lähetysaika>
-SendLetterid: <message_id>
+SendLetterid: <messageId> //Tulee Suomi.fin vastauksessa
 ```
