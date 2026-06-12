@@ -66,7 +66,7 @@ Kirjeen testaukseen Postin kanssa sinne pitää lähettää seuraavat tiedot. Su
 
 ```
 Ympäristö: <kimppa>-test.koha-suomi.fi
-Aineiston nimi: <tiedostonnimi>.pdf
+Aineiston nimi: <messageId>.zip // Sama kuin SendLetterId + .zip
 Lähetysaika: <lähetysaika>
 SendLetterid: <messageId> //Tulee Suomi.fin vastauksessa
 ```
