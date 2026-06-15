@@ -65,8 +65,9 @@ perl -I /home/koha/koha-suomi-messaging /home/koha/koha-suomi-messaging/Pate/cro
 Kirjeen testaukseen Postin kanssa sinne pitää lähettää seuraavat tiedot. Suomi.fi:n messageId-arvoa varten täytyy aktivoida DEBUG-tulostus sessiolle `export DEBUG=1`
 
 ```
-Ympäristö: <kimppa>-test.koha-suomi.fi
+Ympäristö: stage
 Aineiston nimi: <messageId>.zip // Sama kuin SendLetterId + .zip
 Lähetysaika: <lähetysaika>
 SendLetterid: <messageId> //Tulee Suomi.fin vastauksessa
+Asiakastunnus: <Postin asiakastunnus>
 ```
